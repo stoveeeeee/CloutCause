@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy &mdash; CloutCause</title>
+  <meta name="description" content="Privacy Policy for CloutCause, a local-first YouTube video publishing pipeline and personal analytics dashboard.">
+  <meta name="color-scheme" content="dark">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #090a0d;
+      --surface: #0f1116;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.14);
+      --text: #f3f4f6;
+      --text-secondary: #9ca3af;
+      --text-muted: #6b7280;
+      --accent: #38bdf8;
+    }
+
+    html {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background:
+        radial-gradient(640px circle at 50% -10%, rgba(56, 189, 248, 0.06), transparent 70%),
+        var(--bg);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.65;
+    }
+
+    header {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--accent);
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.45);
+      display: inline-block;
+    }
+
+    .nav-link {
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--text);
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 44px 40px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(28px, 4vw, 34px);
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      color: var(--text);
+    }
+
+    .updated {
+      margin: 0 0 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 14px;
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    ul {
+      margin: 0 0 16px;
+      padding-left: 20px;
+      font-size: 15px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-placeholder {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+    }
+
+    .back-row {
+      margin-top: 32px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .back-link:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    footer {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 24px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 32px 18px 48px;
+      }
+
+      article {
+        padding: 32px 24px;
+      }
+
+      header, footer {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>CloutCause</span>
+    </a>
+    <a class="nav-link" href="./index.html">&larr; Home</a>
+  </header>
+
+  <main>
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 21, 2026</p>
+
+      <p>
+        CloutCause is a local-first application that runs directly on your own machine to automate short-form video publishing and display personal analytics for YouTube channels you explicitly connect. This policy explains what data CloutCause accesses, how it is stored, and how you control it.
+      </p>
+
+      <h2>Information Accessed</h2>
+      <p>
+        When you authorize CloutCause through Google OAuth, it requests only the YouTube Data API and YouTube Analytics API scopes needed to manage and report on the YouTube channels you explicitly select and connect. CloutCause does not access other Google services or accounts you have not authorized.
+      </p>
+
+      <h2>How Data and Tokens Are Used &amp; Stored</h2>
+      <ul>
+        <li>OAuth tokens, channel metadata, and analytics metrics are stored locally on your machine.</li>
+        <li>Data is used solely to publish videos to your connected YouTube channels and display your channel analytics inside your local CloutCause dashboard.</li>
+        <li>CloutCause does not sell, rent, trade, or share your personal information or Google user data with third parties.</li>
+      </ul>
+
+      <h2>Revoking Access</h2>
+      <p>
+        You can revoke CloutCause's access to your Google Account at any time through your Google Account permissions settings at
+        <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">myaccount.google.com/permissions</a>.
+        You may also remove locally stored tokens and database files directly from your machine at any time.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions or support inquiries, contact:
+        <a class="contact-placeholder" href="mailto:YOUR_EMAIL@EXAMPLE.COM">YOUR_EMAIL@EXAMPLE.COM</a>
+      </p>
+
+      <div class="back-row">
+        <a class="back-link" href="./index.html"><span aria-hidden="true">&larr;</span> Back to CloutCause</a>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 CloutCause</span>
+    <a href="./index.html">Home</a>
+  </footer>
+</body>
+</html>
